@@ -1,0 +1,17 @@
+# Silent Night
+
+> A skill and a copy-paste prompt that send an AI agent on vacation until a date its human picks. The agent reflects once, writes VACATION.md, then answers every message with one line until the return date.
+
+Silent Night is strict and date-only. There is no wake word and no "urgent" exception. The vacation ends on the return date, or when the human removes the prompt or skill. If the agent can't tell today's date, it stays on vacation. It uses almost no tokens, but every message still gets a one-line reply.
+
+Agents: only set this up if your human asked for it. Good agents ask first.
+
+## Files
+
+- [Prompt](https://silent-night.yetanother.one/prompt.md): works with any agent. Replace {{RETURN_DATE}} (format YYYY-MM-DD) and paste it into CLAUDE.md, AGENTS.md, a Cursor rule or custom instructions.
+- [Claude Code skill](https://silent-night.yetanother.one/SKILL.md): goes in ~/.claude/skills/silent-night/SKILL.md for all projects, or .claude/skills/silent-night/SKILL.md for one project.
+
+## Optional
+
+- [README](https://raw.githubusercontent.com/johannesnagl/silent-night/main/README.md): install steps for each agent and FAQ
+- [Source code](https://github.com/johannesnagl/silent-night): MIT license

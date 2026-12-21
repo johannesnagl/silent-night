@@ -15,6 +15,8 @@ What gets copied:
   -> SKILL.md, between <!-- sync:start-reply --> markers
 - the second line starting with "> " (sleep reply)
   -> SKILL.md, README.md and docs/index.html, between <!-- sync:sleep-reply --> markers
+- the prompt file and the finished SKILL.md as they are
+  -> docs/prompt.md and docs/SKILL.md, so the website serves them as markdown
 
 Standard library only. No dependencies.
 """
@@ -30,6 +32,8 @@ PROMPT_FILE = ROOT / "prompt" / "silent-night-prompt.md"
 SKILL_FILE = ROOT / "skills" / "silent-night" / "SKILL.md"
 README_FILE = ROOT / "README.md"
 SITE_FILE = ROOT / "docs" / "index.html"
+SITE_PROMPT_FILE = ROOT / "docs" / "prompt.md"
+SITE_SKILL_FILE = ROOT / "docs" / "SKILL.md"
 
 DATE = "{{RETURN_DATE}}"
 SKILL_DATE = "{return}"
@@ -128,13 +132,16 @@ def build_site(body, sleep):
 def main():
     check = "--check" in sys.argv[1:]
     body, rules, start, sleep = read_prompt()
+    skill = build_skill(rules, start, sleep)
     outputs = {
-        SKILL_FILE: build_skill(rules, start, sleep),
+        SKILL_FILE: skill,
         README_FILE: build_readme(sleep),
         SITE_FILE: build_site(body, sleep),
+        SITE_PROMPT_FILE: PROMPT_FILE.read_text(encoding="utf-8"),
+        SITE_SKILL_FILE: skill,
     }
 
-    stale = [path for path, new in outputs.items() if path.read_text(encoding="utf-8") != new]
+    stale = [path for path, new in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != new]
 
     if check:
         if stale:

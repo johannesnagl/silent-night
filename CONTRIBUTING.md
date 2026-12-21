@@ -12,6 +12,7 @@ Thanks for helping agents rest. Here is how to change things without breaking th
 | The bullet list under "While on vacation, you NEVER" | The skill |
 | The first line starting with `> ` (start reply) | The skill |
 | The second line starting with `> ` (sleep reply) | The skill, the README and the website |
+| The prompt file and the finished skill, as they are | `docs/prompt.md` and `docs/SKILL.md`, served as markdown on the website |
 
 ## Change the prompt in 3 steps
 
@@ -40,6 +41,9 @@ The build overwrites:
 
 - everything between `<!-- sync:name -->` and `<!-- /sync:name -->` in `SKILL.md`, `README.md` and `docs/index.html`
 - the `PROMPT` constant in `docs/index.html`
+- `docs/prompt.md` and `docs/SKILL.md`
+
+`docs/llms.txt` is written by hand. Update it if the install steps or file names change.
 
 ## Parts you still change in both files
 

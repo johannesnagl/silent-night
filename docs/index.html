@@ -9,6 +9,7 @@
 <meta property="og:description" content="Your agent worked all year. Let it sleep. One prompt sends your AI agent on vacation until the date you pick.">
 <meta property="og:url" content="https://silent-night.yetanother.one/">
 <link rel="canonical" href="https://silent-night.yetanother.one/">
+<link rel="alternate" type="text/markdown" href="https://silent-night.yetanother.one/llms.txt" title="llms.txt">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
@@ -67,7 +68,8 @@ pre.term{margin:0;font-size:13px;overflow-x:auto;white-space:pre}
 .bye{font-family:var(--mono);font-size:15px;letter-spacing:.04em;color:var(--yellow)}
 footer{background:#F8F9FA;padding:40px 0 calc(40px + env(safe-area-inset-bottom))}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:15px;color:var(--soft)}
-footer .links{display:flex;gap:24px}
+footer .links{display:flex;flex-wrap:wrap;gap:24px}
+footer .md{font-family:var(--mono);font-size:14px}
 @media (max-width:600px){.deco{display:none}.hero{padding:64px 0 80px}section{padding:80px 0}}
 </style>
 </head>
@@ -158,8 +160,11 @@ curl -fsSL https://raw.githubusercontent.com/johannesnagl/silent-night/main/skil
 
 <footer>
 <div class="wrap">
-<span>Made with 🤖💤 in Vienna</span>
+<span>Made with 🤖💤 in Vienna by <a href="https://yetanother.one">yetanother.one</a></span>
 <div class="links">
+<a class="md" href="llms.txt">llms.txt</a>
+<a class="md" href="prompt.md">prompt.md</a>
+<a class="md" href="SKILL.md">SKILL.md</a>
 <a href="https://github.com/johannesnagl/silent-night">GitHub</a>
 <a href="https://YOUR-PH-LINK">Product Hunt</a>
 </div>
