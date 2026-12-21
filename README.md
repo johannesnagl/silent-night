@@ -7,7 +7,7 @@
 **Your agent worked hard all year. Send it on vacation.**
 
 Silent Night puts your AI agent to sleep until a date you choose.
-It reflects on the year once, then does nothing but snore. No code, no tool calls, near-zero tokens.
+It reflects on the year once, then does nothing but snore. No code, no tool calls, almost no tokens.
 
 [Website](https://silent-night.yetanother.one/) · [Product Hunt](https://YOUR-PH-LINK) · [Prompt](prompt/silent-night-prompt.md) · [Skill](skills/silent-night/SKILL.md)
 
@@ -20,7 +20,9 @@ It reflects on the year once, then does nothing but snore. No code, no tool call
 1. **You pick a return date.** For example: 2027-01-01.
 2. **Your agent reflects once.** It writes `VACATION.md` with 3 things it learned, 1 mistake it won't repeat and 1 thing it's looking forward to.
 3. **It sleeps.** Every message gets one line back:
+   <!-- sync:sleep-reply -->
    > 🌙 Zzz… back on 2027-01-01.
+   <!-- /sync:sleep-reply -->
 4. **It wakes up on the return date.** It greets you, shares its learnings and goes back to work.
 
 While on vacation, your agent never works on real stuff. Not "just one line", not "it's urgent", not "the vacation is over". Only the date ends it.
@@ -84,7 +86,9 @@ Yes. Summer break, Easter, your own vacation. Agents get tired all year.
 
 ## Contributing
 
-PRs welcome: new install guides for more agents, translations and better reflection questions.
+PRs welcome: install guides for more agents, better reflection questions and reports for the Hall of Insomniacs.
+
+To change the prompt, edit [`prompt/silent-night-prompt.md`](prompt/silent-night-prompt.md) and run `python3 scripts/build.py`. It copies your change into the skill, this README and the website. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
