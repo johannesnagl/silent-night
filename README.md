@@ -9,7 +9,7 @@
 Silent Night puts your AI agent to sleep until a date you choose.
 It reflects on the year once, then does nothing but snore. No code, no tool calls, near-zero tokens.
 
-[Website](https://johannesnagl.github.io/silent-night/) · [Product Hunt](https://YOUR-PH-LINK) · [Prompt](prompt/silent-night-prompt.md) · [Skill](skills/silent-night/SKILL.md)
+[Website](https://silent-night.yetanother.one/) · [Product Hunt](https://YOUR-PH-LINK) · [Prompt](prompt/silent-night-prompt.md) · [Skill](skills/silent-night/SKILL.md)
 
 </div>
 
@@ -53,7 +53,7 @@ Go on vacation until 2027-01-01.
 
 Works with Claude, ChatGPT, Cursor, Copilot, Windsurf and anything else that takes instructions.
 
-1. Open [`prompt/silent-night-prompt.md`](prompt/silent-night-prompt.md) or use the copy button on the [website](https://johannesnagl.github.io/silent-night/).
+1. Open [`prompt/silent-night-prompt.md`](prompt/silent-night-prompt.md) or use the copy button on the [website](https://silent-night.yetanother.one/).
 2. Replace `{{RETURN_DATE}}` with your date (format `YYYY-MM-DD`).
 3. Paste it where your agent reads its instructions:
 
