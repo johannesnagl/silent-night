@@ -70,7 +70,10 @@ footer{background:#F8F9FA;padding:40px 0 calc(40px + env(safe-area-inset-bottom)
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:15px;color:var(--soft)}
 footer .links{display:flex;flex-wrap:wrap;gap:24px}
 footer .md{font-family:var(--mono);font-size:14px}
-@media (max-width:600px){.deco{display:none}.hero{padding:64px 0 80px}section{padding:80px 0}}
+@media (max-width:600px){.deco{display:none}.hero{padding:64px 0 80px}section{padding:80px 0}
+.navlinks,footer .links{row-gap:0}.navlinks a,footer .links a,footer .wrap>span a{display:inline-block;padding:12px 0}
+.actions{flex-direction:column;align-items:stretch}.btn{justify-content:center}
+.card,.steps{padding:24px}}
 </style>
 </head>
 <body>
@@ -166,7 +169,7 @@ curl -fsSL https://raw.githubusercontent.com/johannesnagl/silent-night/main/skil
 <a class="md" href="prompt.md">prompt.md</a>
 <a class="md" href="SKILL.md">SKILL.md</a>
 <a href="https://github.com/johannesnagl/silent-night">GitHub</a>
-<a href="https://YOUR-PH-LINK">Product Hunt</a>
+<a href="https://www.producthunt.com/posts/silent-night">Product Hunt</a>
 </div>
 </div>
 </footer>
