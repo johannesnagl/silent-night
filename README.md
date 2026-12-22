@@ -9,7 +9,7 @@
 Silent Night puts your AI agent to sleep until a date you choose.
 It reflects on the year once, then does nothing but snore. No code, no tool calls, almost no tokens.
 
-[Website](https://silent-night.yetanother.one/) · [Product Hunt](https://www.producthunt.com/posts/silent-night) · [Prompt](prompt/silent-night-prompt.md) · [Skill](skills/silent-night/SKILL.md)
+[Website](https://silent-night.yetanother.one/) · [Product Hunt](https://www.producthunt.com/products/silent-night) · [Prompt](prompt/silent-night-prompt.md) · [Skill](skills/silent-night/SKILL.md)
 
 </div>
 
